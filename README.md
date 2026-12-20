@@ -5,7 +5,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-@apchow-171b21?style=flat-square&logo=github)](https://github.com/apchow)
 [![Portfolio](https://img.shields.io/badge/Portfolio-apchow.github.io-2c4ad9?style=flat-square)](https://apchow.github.io)
 [![Live](https://img.shields.io/badge/Live-fjrmflvq9vh5l.space.mcode.io-f4b940?style=flat-square)](https://fjrmflvq9vh5l.space.mcode.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-apoorv--chowdhary-0a66c2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/apoorv-chowdhary/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Apoorv--Chowdhary-0a66c2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/apoorv-chowdhary/)
 
 I build **simulation engines**, **offline-first AI systems** and **product
 software** — usually as public repositories you can clone, run and check.
@@ -21,17 +21,11 @@ software** — usually as public repositories you can clone, run and check.
 
 ### Featured work
 
-| Repository | What it does |
+| Project | What it does |
 | --- | --- |
-| [logsim](https://github.com/apchow/logsim) | Research-grade simulator that backtests dispatch policies on reverse logistics — nine policies, reproducible KPIs, an MCP server |
-| [gyansutr](https://github.com/apchow/gyansutr) | A sovereign second brain: ingestion, embeddings, retrieval, notes and a cryptographic audit log, entirely on your machine |
-| [FireDrill](https://github.com/Auenchanters/FireDrill) | Atlassian Forge app that turns resolved Jira incidents into playable response drills |
-| [cricwebapp](https://github.com/apchow/cricwebapp) | Pundit Arena — nine cricket tools in one Next.js app, from auction retention to a ball-by-ball scorer |
-| [prahari](https://github.com/apchow/prahari) | SGP4 screening of a protected satellite against the CelesTrak catalogue |
-| [KhataSync](https://github.com/apchow/KhataSync) | Offline vernacular bill reconciliation and a 45-day MSME cashflow shield |
-| [pytmoverlord](https://github.com/apchow/pytmoverlord) | 3-way trade reconciliation turning verified supplier invoices into instant NBFC credit |
-| [ridesaathi](https://github.com/apchow/ridesaathi) | Phone-based crash and hazard assist for two-wheeler riders |
-| [agentgater](https://github.com/apchow/agentgater) | Approval Gate — intercepts high-consequence agent tool calls and logs every human decision |
+| [Gyan Sutra](https://github.com/apchow/gyansutr) | A sovereign second brain: ingestion, embeddings, retrieval, notes and a cryptographic audit log, entirely on your machine |
+| [Fire Drill](https://github.com/Auenchanters/FireDrill) | Atlassian Forge app that turns resolved Jira incidents into playable response drills |
+| [Pundit Arena](https://github.com/apchow/cricwebapp) | A quick Next.js web app with nine cricket tools, from auction retention to a ball-by-ball scorer |
 
 ### How I work
 
